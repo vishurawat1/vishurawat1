@@ -1,41 +1,43 @@
-[![MasterHead](https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif)](https://RishabhhG.io)
+# Vishwajeet Rawat
 
-<h1 align="left">Hey 👋 What's up?</h1>
+Full Stack Developer building web applications and AI-powered products.
 
-###
+I work across frontend, backend, databases, and AI integrations, with a focus on turning product requirements into reliable, usable software.
 
-<p align="left">My name is Vishwajeet Rawat and I'm a FullStack Developer (LLM, NLP, RAG).</p>
+- 🎓 Computer Science undergraduate at VIT Bhopal
+- 🔭 Building full-stack applications with Next.js, React, TypeScript, Node.js, and PostgreSQL
+- 🤖 Exploring LLM-powered workflows and practical AI integrations
+- ☁️ Learning cloud infrastructure, deployment, and production engineering
+- 🌐 Portfolio: [rawwat.com](https://rawwat.com)
 
-###
-<img align="right" alt="Coding" width="400" src="https://media.giphy.com/media/RbDKaczqWovIugyJmW/giphy.gif">
-<p align="left">💻 A programmer with an ardent passion for Full stack development and ai integration<br>🔭 Final year Computer science @ VIT Bhopal<br>🌱 Currently mastering cloud infrastructure</p>
+## Tech Stack
 
-###
+**Frontend**  
+React · Next.js · TypeScript · JavaScript · Tailwind CSS
 
-<h2 align="left">I code with</h2>
+**Backend & APIs**  
+Node.js · Express.js · REST APIs · Python
 
-###
+**Data & Infrastructure**  
+PostgreSQL · Prisma · Firebase · Docker · Git · GitHub Actions
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg" height="40" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="github logo"  />
-</div>
+**AI**  
+LLM API integration · Prompt design · AI-assisted document processing
 
-###
+## Selected Projects
 
-###
+| Project | What it demonstrates |
+| --- | --- |
+| [CarePulse HIMS](https://github.com/vishurawat1/carepulse-hims) | Hospital workflows, PostgreSQL, Prisma, authentication, and role-based access |
+| [Dukanoo](https://github.com/vishurawat1/dukano-asn) | Order lifecycle, REST APIs, real-time updates, and full-stack application design |
+| [AI Resume Analyzer](https://github.com/vishurawat1/resume-analysis) | Resume parsing, LLM integration, structured analysis, and PDF generation |
+| [Portfolio](https://github.com/vishurawat1/Portfolio) | Personal portfolio built with Next.js |
+
+## Connect
+
+- Portfolio: [rawwat.com](https://rawwat.com)
+- GitHub: [@vishurawat1](https://github.com/vishurawat1)
+
+---
+
+I value clear architecture, maintainable code, useful documentation, and software that solves real problems.
