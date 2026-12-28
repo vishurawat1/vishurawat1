@@ -16,17 +16,17 @@ I work across frontend, backend, databases, and AI integrations, with a focus on
 
 ## Tech Stack
 
-**01 / THE INTERFACE**  
-Where ideas become usable products — React, Next.js, TypeScript, JavaScript, and Tailwind CSS.
+**Frontend**  
+React · Next.js · TypeScript · JavaScript · Tailwind CSS
 
-**02 / THE ENGINE**  
-The logic behind the experience — Node.js, Express.js, Python, and REST APIs.
+**Backend & APIs**  
+Node.js · Express.js · REST APIs · Python
 
-**03 / DATA & DELIVERY**  
-Storing, shipping, and scaling applications — PostgreSQL, Prisma, Firebase, Docker, AWS, Git, and GitHub Actions.
+**Data & Infrastructure**  
+PostgreSQL · Prisma · Firebase · Docker · Git · GitHub Actions
 
-**04 / APPLIED AI**  
-Making software more capable — LLM API integrations, prompt design, and AI-powered document processing.
+**AI**  
+LLM API integration · Prompt design · AI-assisted document processing
 
 ## Selected Projects
 
