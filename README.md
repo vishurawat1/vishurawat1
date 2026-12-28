@@ -1,4 +1,4 @@
-[![MasterHead](https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif)](https://RishabhhG.io)
+[![MasterHead](https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif)](https://rawwat.com)
 
 <h1 align="center">Hi, I'm Vishwajeet Rawat 👋</h1>
 
@@ -8,7 +8,7 @@
 
 I work across frontend, backend, databases, and AI integrations, with a focus on turning product requirements into reliable, usable software.
 
-- 🎓 Computer Science undergraduate at VIT Bhopal
+- 🎓 Final-year Computer Science student at VIT Bhopal
 - 🔭 Building full-stack applications with Next.js, React, TypeScript, Node.js, and PostgreSQL
 - 🤖 Exploring LLM-powered workflows and practical AI integrations
 - ☁️ Learning cloud infrastructure, deployment, and production engineering
@@ -32,10 +32,11 @@ LLM API integration · Prompt design · AI-assisted document processing
 
 | Project | What it demonstrates |
 | --- | --- |
-| [CarePulse HIMS](https://github.com/vishurawat1/carepulse-hims) | Hospital workflows, PostgreSQL, Prisma, authentication, and role-based access |
+| [CarePulse HIMS](https://github.com/vishurawat1/carepulse-hims) · [Live Demo](https://carepulse-hims.vercel.app) | Hospital workflows, PostgreSQL, Prisma, authentication, and role-based access |
 | [Dukanoo](https://github.com/vishurawat1/dukano-asn) | Order lifecycle, REST APIs, real-time updates, and full-stack application design |
 | [AI Resume Analyzer](https://github.com/vishurawat1/resume-analysis) | Resume parsing, LLM integration, structured analysis, and PDF generation |
 | [Portfolio](https://github.com/vishurawat1/Portfolio) | Personal portfolio built with Next.js |
+| [Budget Bites Calculator](https://budget-bites-calculator.vercel.app) | Banquet budgeting, multi-day event planning, plate-level food costing, sweets, and venue expenses |
 
 ## Connect
 
