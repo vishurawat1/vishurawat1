@@ -37,16 +37,6 @@ LLM API integration · Prompt design · AI-assisted document processing
 | [AI Resume Analyzer](https://github.com/vishurawat1/resume-analysis) | Resume parsing, LLM integration, structured analysis, and PDF generation |
 | [Portfolio](https://github.com/vishurawat1/Portfolio) | Personal portfolio built with Next.js |
 
-## Contribution Activity
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vishurawat1/vishurawat1/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vishurawat1/vishurawat1/output/github-contribution-grid-snake.svg" />
-    <img alt="Animated snake moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/vishurawat1/vishurawat1/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
 ## Connect
 
 - Portfolio: [rawwat.com](https://rawwat.com)
