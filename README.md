@@ -16,17 +16,28 @@ I work across frontend, backend, databases, and AI integrations, with a focus on
 
 ## Tech Stack
 
-**Frontend**  
-React · Next.js · TypeScript · JavaScript · Tailwind CSS
+<p><strong>Frontend</strong></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS" />
+</p>
 
-**Backend & APIs**  
-Node.js · Express.js · REST APIs · Python
+<p><strong>Backend &amp; APIs</strong></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python" alt="Node.js, Express, Python" />
+  <img src="https://img.shields.io/badge/REST%20APIs-2F6FEB?style=flat" alt="REST APIs" />
+</p>
 
-**Data & Infrastructure**  
-PostgreSQL · Prisma · Firebase · Docker · Git · GitHub Actions
+<p><strong>Databases &amp; Infrastructure</strong></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,prisma,firebase,docker,aws,git,github,githubactions" alt="PostgreSQL, Prisma, Firebase, Docker, AWS, Git, GitHub, GitHub Actions" />
+</p>
 
-**AI**  
-LLM API integration · Prompt design · AI-assisted document processing
+<p><strong>AI &amp; Integrations</strong></p>
+<p>
+  <img src="https://img.shields.io/badge/LLM%20Integrations-111827?style=flat" alt="LLM integrations" />
+  <img src="https://img.shields.io/badge/Prompt%20Design-6B46C1?style=flat" alt="Prompt design" />
+  <img src="https://img.shields.io/badge/AI%20Document%20Processing-0F766E?style=flat" alt="AI document processing" />
+</p>
 
 ## Selected Projects
 
