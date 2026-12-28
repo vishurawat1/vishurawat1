@@ -1,6 +1,13 @@
-# Vishwajeet Rawat
+<!-- Intro animation -->
+<p align="center">
+  <img src="https://media.giphy.com/media/26xBwdIuRJiAIqHwA/giphy.gif" width="120" alt="Hello waving animation" />
+</p>
 
-Full Stack Developer building web applications and AI-powered products.
+<h1 align="center">Hi, I'm Vishwajeet Rawat 👋</h1>
+
+<p align="center">
+  Full Stack Developer building web applications and AI-powered products.
+</p>
 
 I work across frontend, backend, databases, and AI integrations, with a focus on turning product requirements into reliable, usable software.
 
@@ -32,6 +39,16 @@ LLM API integration · Prompt design · AI-assisted document processing
 | [Dukanoo](https://github.com/vishurawat1/dukano-asn) | Order lifecycle, REST APIs, real-time updates, and full-stack application design |
 | [AI Resume Analyzer](https://github.com/vishurawat1/resume-analysis) | Resume parsing, LLM integration, structured analysis, and PDF generation |
 | [Portfolio](https://github.com/vishurawat1/Portfolio) | Personal portfolio built with Next.js |
+
+## Contribution Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vishurawat1/vishurawat1/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vishurawat1/vishurawat1/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated snake moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/vishurawat1/vishurawat1/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
 
 ## Connect
 
